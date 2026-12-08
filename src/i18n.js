@@ -1,0 +1,45 @@
+export const translate = (language, key) => {
+  if (language !== 'mr') return key
+  const mr = {
+    'Overview': 'आढावा', 'Transactions': 'व्यवहार', 'Budgets': 'अंदाजपत्रक', 'Media vault': 'पावत्या', 'Settings': 'सेटिंग्ज',
+    'YOUR MONEY, IN MOTION': 'तुमच्या पैशांचा आढावा', 'WORKSPACE': 'तुमची जागा', 'Saved on this device': 'या डिव्हाइसवर जतन केले', 'Personal account': 'वैयक्तिक खाते', 'Student account': 'विद्यार्थी खाते',
+    'Ambient': 'मंद प्रकाश', 'THE BIG PICTURE': 'एकूण चित्र', 'Cash flow': 'पैशांचा प्रवाह', 'WHERE IT GOES': 'खर्च कुठे होतो', 'Spending mix': 'खर्चाचे विभाजन', 'THIS MONTH': 'या महिन्यात', 'TOTAL SPENT': 'एकूण खर्च', 'THE LATEST': 'अलीकडील', 'Recent activity': 'अलीकडील व्यवहार', 'View all': 'सर्व पहा', 'Add transaction': 'व्यवहार जोडा', 'View activity': 'व्यवहार पहा',
+    'TOTAL BALANCE': 'एकूण शिल्लक', 'Across all activity': 'सर्व व्यवहारांची', 'Money in this month': 'या महिन्यातील जमा', 'Money out this month': 'या महिन्यातील खर्च', 'SAVINGS RATE': 'बचतीचे प्रमाण', 'Income kept this month': 'या महिन्यातील बचत', 'A LITTLE STRUCTURE': 'खर्चाची मर्यादा', 'Budget pulse': 'अंदाजपत्रक स्थिती', 'All budgets': 'सर्व अंदाजपत्रके', 'Explore budgets': 'अंदाजपत्रक पहा',
+    'YOUR MONEY, ACCOUNTED FOR': 'तुमचे सर्व व्यवहार', 'Every little detail, all in one place.': 'सर्व आर्थिक नोंदी एकाच ठिकाणी.', 'New transaction': 'नवीन व्यवहार', 'Search your transactions...': 'व्यवहार शोधा...', 'All activity': 'सर्व व्यवहार', 'Expenses': 'खर्च', 'Income': 'उत्पन्न',
+    'MAKE ROOM FOR WHAT MATTERS': 'महत्त्वाच्या गोष्टींसाठी बचत', 'Gentle guardrails for this month.': 'या महिन्यासाठी सोपी खर्च मर्यादा.', 'Edit limits': 'मर्यादा बदला', 'Cancel': 'रद्द करा', 'Save budget limits': 'मर्यादा जतन करा', 'SPENT SO FAR': 'आतापर्यंत खर्च', 'USED': 'वापरले', 'MONTHLY LIMIT': 'मासिक मर्यादा', 'left': 'शिल्लक', 'over': 'जास्त',
+    'MEMORIES WITH A PAPER TRAIL': 'खरेदीच्या पावत्या', 'Your purchase moments, beautifully filed.': 'तुमच्या खरेदीच्या नोंदी एकाच ठिकाणी.', 'ATTACHMENTS': 'जोडलेल्या फाइल्स', 'YOUR RECEIPT VAULT': 'तुमच्या पावत्या', 'Little things worth keeping.': 'महत्त्वाच्या पावत्या जतन करा.',
+    'Profile & categories': 'प्रोफाइल आणि खर्च प्रकार', 'PROFILE & PREFERENCES': 'प्रोफाइल आणि पसंती', 'Edit your details and make the tracker yours.': 'तुमची माहिती आणि खर्च प्रकार बदला.', 'Full name': 'पूर्ण नाव', 'Email address': 'ईमेल पत्ता', 'How will you use Expanse?': 'Expanse कसे वापराल?', 'Personal': 'वैयक्तिक', 'Student': 'विद्यार्थी', 'Family': 'कुटुंब', 'Save profile': 'प्रोफाइल जतन करा', 'Spending categories': 'खर्चाचे प्रकार', 'Add a category': 'खर्च प्रकार जोडा', 'Category name': 'प्रकाराचे नाव', 'Add category': 'प्रकार जोडा', 'Remove': 'काढा', 'Choose a language': 'भाषा निवडा', 'English': 'इंग्रजी', 'Marathi': 'मराठी',
+    'Continue to dashboard': 'डॅशबोर्डवर जा', 'Create account': 'खाते तयार करा', 'Sign in': 'साइन इन', 'Your name': 'तुमचे नाव', 'Password': 'पासवर्ड', 'Launch live demo': 'डेमो सुरू करा', 'Your data stays on this device': 'तुमचा डेटा याच डिव्हाइसवर राहतो', 'Money, in focus.': 'पैशांचा स्पष्ट आढावा.',
+    'WHAT WAS IT FOR?': 'कशासाठी खर्च?', 'CATEGORY': 'खर्च प्रकार', 'DATE': 'तारीख', 'PAYMENT METHOD': 'पेमेंट पद्धत', 'Mark as recurring': 'नियमित व्यवहार म्हणून नोंदवा', 'Add a receipt or video note': 'पावती किंवा छोटा व्हिडिओ जोडा', 'Drop a file here or click to browse · max 40 MB': 'फाइल इथे टाका किंवा निवडा · कमाल 40 MB', 'Save changes': 'बदल जतन करा', 'Expense': 'खर्च',
+  }
+  Object.assign(mr, {
+    'Profile saved': 'प्रोफाइल जतन केले', 'Profile & categories': 'प्रोफाइल आणि खर्च प्रकार',
+    'Your profile is private to this browser.': 'तुमचे प्रोफाइल या ब्राउझरमध्येच राहते.',
+    'That category already exists': 'हा खर्च प्रकार आधीपासून आहे', 'You can use up to 20 categories': 'जास्तीत जास्त २० प्रकार वापरता येतात',
+    'Category added': 'खर्च प्रकार जोडला', 'Category removed': 'खर्च प्रकार काढला', 'In use': 'वापरात', 'Available': 'उपलब्ध',
+    'This category is used by a transaction. Edit that transaction first.': 'या प्रकाराचा व्यवहार आहे. आधी तो व्यवहार बदला.',
+    'Keep at least one category': 'किमान एक खर्च प्रकार ठेवा', 'Removing a category that has transactions is blocked so your history stays intact.': 'व्यवहार असलेला प्रकार काढता येत नाही, त्यामुळे तुमचा इतिहास सुरक्षित राहतो.',
+    'Student tip: add categories like Books, Transport, and Campus food to see where your allowance goes.': 'विद्यार्थी सूचना: पुस्तकं, प्रवास आणि कॅन्टीन असे प्रकार जोडा आणि खिशातील पैसे कुठे खर्च होतात ते पहा.',
+    'Your login and finance data stay in this browser only. Do not use a real password here. Other people opening your shared link have separate browser data.': 'तुमचे लॉगिन आणि आर्थिक माहिती याच ब्राउझरमध्ये राहते. खरा पासवर्ड वापरू नका. शेअर केलेली लिंक उघडणाऱ्या प्रत्येकाची माहिती वेगळी राहते.',
+    'Sign out': 'साइन आउट', 'Food': 'खाद्यपदार्थ', 'Tech': 'तंत्रज्ञान', 'Travel': 'प्रवास', 'Bills': 'बिले',
+    'Entertainment': 'मनोरंजन', 'Shopping': 'खरेदी', 'Work': 'काम', 'Health': 'आरोग्य', 'Other': 'इतर',
+    'TRANSACTION': 'व्यवहार', 'CATEGORY': 'खर्च प्रकार', 'DATE': 'तारीख', 'PAYMENT': 'पेमेंट', 'AMOUNT': 'रक्कम',
+    'YOUR MONEY, ACCOUNTED FOR': 'तुमचे सर्व व्यवहार', 'Every little detail, all in one place.': 'सर्व आर्थिक नोंदी एकाच ठिकाणी.',
+    'New transaction': 'नवीन व्यवहार', 'Search your transactions...': 'व्यवहार शोधा...', 'All activity': 'सर्व व्यवहार', 'Expenses': 'खर्च', 'Income': 'उत्पन्न',
+    'MAKE ROOM FOR WHAT MATTERS': 'महत्त्वाच्या गोष्टींसाठी बचत', 'Gentle guardrails for this month.': 'या महिन्यासाठी सोपी खर्च मर्यादा.',
+    'Edit limits': 'मर्यादा बदला', 'Cancel': 'रद्द करा', 'Save budget limits': 'मर्यादा जतन करा', 'SPENT SO FAR': 'आतापर्यंत खर्च',
+    'USED': 'वापरले', 'MONTHLY LIMIT': 'मासिक मर्यादा', 'MEMORIES WITH A PAPER TRAIL': 'खरेदीच्या पावत्या',
+    'Your purchase moments, beautifully filed.': 'तुमच्या खरेदीच्या नोंदी एकाच ठिकाणी.', 'ATTACHMENTS': 'जोडलेल्या फाइल्स',
+    'YOUR RECEIPT VAULT': 'तुमच्या पावत्या', 'Little things worth keeping.': 'महत्त्वाच्या पावत्या जतन करा.',
+    'Light': 'हलकी थीम', 'Dark': 'गडद थीम', 'Settings': 'सेटिंग्ज',
+    'Choose a language': 'भाषा निवडा', 'Account type': 'खात्याचा प्रकार', 'Money,': 'पैशांचा', 'in focus.': 'स्पष्ट आढावा.', 'A little more clarity. A lot more possibility.': 'अधिक स्पष्टता. अधिक संधी.',
+    'At least 6 characters': 'किमान ६ अक्षरे', 'One moment…': 'एक क्षण...', 'NO SIGN-UP NEEDED': 'नोंदणीची गरज नाही',
+    'Student categories added': 'विद्यार्थ्यांचे खर्च प्रकार जोडले', 'Student categories are already added': 'विद्यार्थ्यांचे खर्च प्रकार आधीच जोडले आहेत',
+    'Add student categories': 'विद्यार्थ्यांचे खर्च प्रकार जोडा', 'Display currency': 'चलन निवडा', 'Currency updated': 'चलन बदलले',
+    'Your sign-in stays saved after refresh until you sign out. Credentials and transactions are stored in this browser; receipt files use IndexedDB. They are not encrypted or shared across devices, so do not use a real password.': 'तुम्ही साइन आउट करेपर्यंत रिफ्रेश केल्यानंतरही लॉगिन सुरू राहते. लॉगिन आणि व्यवहार या ब्राउझरमध्ये, तर पावत्या IndexedDB मध्ये जतन होतात. माहिती एनक्रिप्टेड नसते किंवा डिव्हाइसदरम्यान शेअर होत नाही, त्यामुळे खरा पासवर्ड वापरू नका.',
+    'Your account and password are in localStorage under expanse_users. The expanse_session sign-in stays active after refresh until you sign out. Transactions use expanse_data_userId and receipt files use IndexedDB. This is unencrypted and per browser, so do not use a real password.': 'तुमचे खाते आणि पासवर्ड localStorage मधील expanse_users मध्ये साठतात. expanse_session लॉगिन साइन आउट करेपर्यंत रिफ्रेशनंतरही सुरू राहते. व्यवहार expanse_data_userId मध्ये आणि पावत्या IndexedDB मध्ये साठतात. ही माहिती एनक्रिप्टेड नसते आणि प्रत्येक ब्राउझरसाठी वेगळी असते; खरा पासवर्ड वापरू नका.',
+    'Your sign-in stays saved after refresh until you sign out. Credentials and transactions are stored in this browser; receipt files use IndexedDB. They are not encrypted or shared across devices, so do not use a real password.': 'तुम्ही साइन आउट करेपर्यंत रिफ्रेश केल्यानंतरही लॉगिन सुरू राहते. लॉगिन आणि व्यवहार या ब्राउझरमध्ये, तर पावत्या IndexedDB मध्ये जतन होतात. माहिती एनक्रिप्टेड नसते किंवा डिव्हाइसदरम्यान शेअर होत नाही, त्यामुळे खरा पासवर्ड वापरू नका.',
+    'File is larger than 40 MB': 'फाइल ४० MB पेक्षा मोठी आहे', 'Choose an image or a video file': 'फोटो किंवा व्हिडिओ फाइल निवडा',
+  })
+  return mr[key] || key
+}

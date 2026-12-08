@@ -1,0 +1,1 @@
+export default { content: ['./index.html', './src/**/*.{js,jsx}'], theme: { extend: { colors: { void: '#05050A', cyan: '#00F5D4', magenta: '#FF007F', purple: '#9D4EDD', amber: '#FFB703' }, fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] } } }, plugins: [] }

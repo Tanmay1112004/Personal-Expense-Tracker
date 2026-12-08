@@ -31,9 +31,11 @@ The workflow in `.github/workflows/pages.yml` runs on pull requests and pushes t
    git push -u origin main
    ```
 
-3. In GitHub, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+3. In GitHub, open **Settings → Pages**, select **Build and deployment → Source → GitHub Actions**, and save. Pages must be enabled for the repository before the first deployment; otherwise the deploy step returns a 404.
 4. Open the repository's **Actions** tab and wait for **Build and deploy to GitHub Pages** to finish. The deployed URL is shown on the workflow run and under **Settings → Pages**. For a project repository, it normally looks like `https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPOSITORY/`.
 5. For later updates, commit and push to `main`; Actions will build and deploy automatically.
+
+If an earlier run failed with a Pages deployment 404, enable Pages as in step 3, push this updated workflow, then select **Actions → Build and deploy to GitHub Pages → Re-run all jobs** if no new run starts.
 
 Each pull request checks that the app builds. Only pushes to `main` publish the site. Hash routing and Vite's relative asset base support GitHub Pages project URLs.
 
@@ -44,6 +46,7 @@ Each pull request checks that the app builds. Only pushes to `main` publish the 
 - Attach images or short videos to transactions; preview attachments in the media vault.
 - Edit profile name, email, and intended use (Personal, Student, or Family). Student presets add Books, Transport, and Campus food categories.
 - Add and remove spending categories, edit budgets, and choose display currency.
+- New accounts default to INR. Existing accounts using the previous USD default switch to INR on next load; transaction numbers stay as entered and are not exchange-rate converted.
 - English and Marathi interface labels, plus a warm light theme and dark theme.
 - Export transactions as CSV; export and restore JSON transaction/budget backups.
 
